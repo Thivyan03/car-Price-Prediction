@@ -1,0 +1,13 @@
+Model,Train Accuracy,Test Accuracy,Precision,Recall,F1 Score
+Logistic Regression (Tuned),0.9756,0.975,0.9759,0.975,0.975
+SVC (Tuned),0.98125,0.9275,0.9298,0.9275,0.9279
+XGBoost (Tuned),1,0.9175,0.9183,0.9175,0.9175
+Logistic Regression,0.9756,0.975,0.9751,0.9746,0.9744
+SVC,0.9831,0.8925,0.8955,0.8925,0.8932
+XGBoost,1,0.905,0.9061,0.905,0.9051
+Gradient Boosting,0.9994,0.905,0.9062,0.905,0.9054
+Random Forest,1,0.8925,0.8961,0.8925,0.8933
+Decision Tree,1,0.835,0.8363,0.835,0.8343
+AdaBoost,0.7319,0.715,0.7089,0.715,0.7088
+KNN,0.6969,0.53,0.5697,0.53,0.5407
+Naive Bayes,0.8194,0.7975,0.8061,0.7975,0.7994
